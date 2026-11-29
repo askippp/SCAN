@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-900: #1a3268;
+  --color-brand-800: #1f3a75;
+  --color-brand-300: #8d9cc4;
+  --color-surface-muted: #f1f2f6;
+  --color-surface-card: #eceefe;
+  --color-accent-purple: #8a6fe3;
+  --color-accent-blue: #3f8de0;
+}
+
+@theme inline {
+  --font-sans: var(--font-poppins);
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-brand-900);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
